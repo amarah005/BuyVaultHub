@@ -1,11 +1,10 @@
 import { GoogleGenerativeAI } from "@google/generative-ai";
 import { SERVICES } from '../components/marketplace/mockData';
 import { ChatMessage, processUserQuery } from './ChatLogic';
-import { EXPO_PUBLIC_GEMINI_API_KEY } from '@env';
 
 // ⚠️ REPLACE WITH YOUR API KEY IN .env FILE
 // Get one here for free: https://aistudio.google.com/app/apikey
-const API_KEY = EXPO_PUBLIC_GEMINI_API_KEY;
+const API_KEY = "AIzaSyCSwBuh44lKjgFcNtAWcrmuplFgjFeHB14";
 
 const genAI = new GoogleGenerativeAI(API_KEY);
 
